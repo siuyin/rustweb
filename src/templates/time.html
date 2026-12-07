@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Current UTC time</title>
+  <link rel="stylesheet" href="https://unpkg.com/open-props/open-props.min.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/gh/starfederation/datastar@v1.0.5/bundles/datastar.js"></script>
+  <style>{{css}}</style>
+</head>
+<body data-init="@get('/time/stream')">
+  <nav>
+    <a href="/">home</a>
+    <a href="/time">time/api</a>
+    <a href="/time?html">time</a>
+  </nav>
+  <p class="subtext">Current UTC time</p>
+  <h1 id="time">{{time}}</h1>
+</body>
+</html>
